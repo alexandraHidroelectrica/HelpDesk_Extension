@@ -34,7 +34,7 @@ export default class HideControlsApplicationCustomizer
     const home = siteUrl;
     const homeLower = home.toLowerCase();
     const url = window.location.href.toLowerCase();
-    
+
     console.log('[HideControls] Site URL:', siteUrl);
     console.log('[HideControls] Home URL:', home);
     console.log('[HideControls] Current URL:', window.location.href);
@@ -151,7 +151,7 @@ export default class HideControlsApplicationCustomizer
    */
   private _protectRestrictedUrls(isPrivileged: boolean, homeLower: string): void {
     console.log('[HideControls] _protectRestrictedUrls called, isPrivileged:', isPrivileged);
-    
+
     if (isPrivileged) {
       console.log('[HideControls] User is privileged, skipping URL protection');
       return;
@@ -221,7 +221,7 @@ export default class HideControlsApplicationCustomizer
    */
   private _startHidingLoop(): void {
     console.log('[HideControls] Starting hiding loop for UI elements...');
-    
+
     const hideOnce = (): void => {
 
       // --- Hide Settings gear ---
